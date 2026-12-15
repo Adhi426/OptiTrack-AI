@@ -28,24 +28,25 @@ OptiTrack AI is a software research prototype for **Development of an AI-Based V
 
 Mobile optical terminals require accurate pointing despite motion and environmental disturbances. OptiTrack AI renders a virtual optical beacon, processes camera frames using computer vision and machine learning, predicts target motion, and automatically adjusts a virtual pan-tilt camera. Mission Control X exposes live telemetry, interactive 3D geometry, controls and experiment history.
 
-## Mission Control X
+## 🛰️ Mission Control X
 
-> Screenshot placeholders — capture your actual running dashboard and save the images under `docs/screenshots/` before uncommenting the image links below.
+### 01 — Mission Overview & Live Optical Sensor
 
-| View | Screenshot filename |
-| --- | --- |
-| Mission overview and live optical sensor | `docs/screenshots/mission-control.png` |
-| Interactive 3D terminal geometry | `docs/screenshots/terminal-3d.png` |
-| Environmental disturbance controls | `docs/screenshots/operations.png` |
-| Experiment history and charts | `docs/screenshots/experiments.png` |
-
-<!--
 ![Mission Control](docs/screenshots/mission-control.png)
-![3D terminal geometry](docs/screenshots/terminal-3d.png)
-![Operations](docs/screenshots/operations.png)
-![Experiment history](docs/screenshots/experiments.png)
--->
 
+### 02 — Interactive 3D Terminal Geometry
+
+![3D Terminal Geometry](docs/screenshots/terminal-3d.png)
+
+### 03 — Environmental Disturbance Controls
+
+![Operations](docs/screenshots/operations.png)
+
+### 04 — Experiment History & Performance Analysis
+
+![Experiment History](docs/screenshots/experiments.png)
+
+---
 ## System architecture
 
 ```mermaid
