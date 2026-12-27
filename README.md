@@ -14,7 +14,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ![Modules](https://img.shields.io/badge/Functional_modules-8-0891b2)
-![Tests](https://img.shields.io/badge/Reported_tests-38%2F38-success)
+[![CI](https://github.com/Adhi426/OptiTrack-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Adhi426/OptiTrack-AI/actions/workflows/ci.yml)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 ![Scope](https://img.shields.io/badge/Scope-Simulation_only-orange)
 
@@ -177,7 +177,7 @@ cd frontend
 npm run build
 ```
 
-The last reported local test run passed all 38 Python tests. Re-run tests after changes; the badge is a historical status, not a live CI result.
+The automated [CI workflow](.github/workflows/ci.yml) runs the full Python `unittest` suite on Python 3.11 and 3.12 and builds the frontend bundle on every push and pull request to `main`. The latest local run passed all 38 Python tests.
 
 ## API reference
 
